@@ -10,6 +10,9 @@ It can easily be self hosted as it is contained
 in **a single Docker container**. It should be placed behind a reverse proxy
 (such as _NGINX_ or _Traefik_) for TLS and to enable geolocation functionality.
 
+AI disclosure: OpenAI Codex was used for implementing the UI and finishing
+the frontend of the web application.
+
 ## Tech stack
 
 - Backend:
